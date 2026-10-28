@@ -345,6 +345,7 @@ class SimkinECCAp2compiler(object):
         maxmin={}
         self.xMinMinus={}
         self.xMaxPlus={}
+        #print(f"orig_moves {orig_moves}")
 
         for omove in orig_moves:
             maxmin[omove[4:6]]=True
@@ -358,7 +359,7 @@ class SimkinECCAp2compiler(object):
                 for lane in range(prevMinMinus-1,minMinus-1,-1):
                      lane_recipes(lane,phasedir)
 
-                #print_xtable(phasedir,maxmin[1],maxmin[0])
+                #print_xtable(phasedir,minMinus,maxPlus)
                 prevMinMinus,prevMaxPlus = minMinus,maxPlus
 
                 toFindPeriod = False
@@ -658,7 +659,7 @@ class SimkinECCAp2compiler(object):
     def pack_delayed1(self, delayed):
         res=""
         for key,value in delayed.items():
-            res += f" {key}:({self.pack_letters(value[0])},{value[1]})"
+            res += f" {key}:({self.pack_letters(value[0])},{value[1]},{value[2]})"
         return res
 
     def pack_subresults(self):
@@ -705,16 +706,21 @@ class SimkinECCAp2compiler(object):
             for phaseswitch in range(2):
                 for key, value in self.delayed1[phaseswitch].items():
                     updateIfBetter(key, phaseswitch, (key, 1, '@'*value[2]), value[1]) # delayed correspond to doing nothing ... required to roll delayed2 out as we do not process glider pairs emited to different directions (not worth implementing)
-        elif len(goptions) == 1 and goptions[0][0] == 'w':
+        elif len(goptions) == 1 and (goptions[0][0] == 'w' or goptions[0][0] == 'v'):
             repeat = 1 if len(goptions[0])==1 else int(goptions[0][1:])
+            figure_eight = (goptions[0][0] == 'v')
             goptions=[]
+            # requires A = +1, B = [0] (90)
             for phaseswitch in range(2):
                 for key, value in self.delayed1[phaseswitch].items():
-                    # requires A = +1, B = [0] (90)
+                    figure_eight_min=73
                     checkpoint_min = 25
-                    if repeat >= checkpoint_min:
+                    wd = self.name2l['remove_checkpoint']
+                    if (repeat >= figure_eight_min) and figure_eight:
+                        wy = self.name2l['eater_with_figure_eight']
+                        wmove = 'A' * (21-(key%8)) + wy + ('A'*120)*(repeat-figure_eight_min)+'A'*113 + wd + wd + 'A' * (17+key%8)
+                    elif repeat >= checkpoint_min:
                         wz = self.name2l['checkpoint_activated']
-                        wd = self.name2l['remove_checkpoint']
                         wmove = 'A' * (21-(key%8)) + wz + ('A'*120)*(repeat-checkpoint_min)+'A'*54 + wd + 'A' * (17+key%8)
                     elif repeat > 2:
                         w3 = self.name2l['wait3']
@@ -818,8 +824,8 @@ class SimkinECCAp2compiler(object):
                             self.cur[phaseswitch] = value[0][0]
                             joiner = len(self.subresults)
                             self.subresults.append(self.delayed1[phaseswitch][self.cur[phaseswitch]][0])
-                            print(f"self.subresults[{joiner}]='{self.pack_letters(self.subresults[joiner])}'")
-                            self.delayed1[phaseswitch][value[0][0]]=(f"{joiner}:",self.delayed1[phaseswitch][value[0][0]][1],0)
+                            #print(f"self.subresults[{joiner}]='{self.pack_letters(self.subresults[joiner])}'")
+                            self.delayed1[phaseswitch][value[0][0]]=(f"{joiner}:",self.delayed1[phaseswitch][value[0][0]][1],self.delayed1[phaseswitch][value[0][0]][2])
                 for key, value in self.delayed[phaseswitch].items(): #let us include the history (if not cut) and allocate comments counter
                     if value[0][1] == 1:
                         self.delayed[phaseswitch][key]=(self.delayed1[phaseswitch][value[0][0]][0]+value[0][2], value[1], 0)
@@ -879,14 +885,14 @@ class SimkinECCAp2compiler(object):
             comment = "--".join(lane_parts[1:])
             if len(comment)>0:
                 self.comments.append(comment)
-                print(f'self.comments[{len(self.comments)-1}]={self.comments[-1]}')
+                #print(f'self.comments[{len(self.comments)-1}]={self.comments[-1]}')
                 for phaseswitch in range(2):
                     for key in self.delayed1[phaseswitch].keys():
                         self.delayed1[phaseswitch][key]=(self.delayed1[phaseswitch][key][0],self.delayed1[phaseswitch][key][1],self.delayed1[phaseswitch][key][2]+1) # adding end of lane mark
-                        print(f'self.delayed1[{phaseswitch}][{key}]=({self.pack_letters(self.delayed1[phaseswitch][key][0])},{self.delayed1[phaseswitch][key][1]},{self.delayed1[phaseswitch][key][2]})')
+                        #print(f'self.delayed1[{phaseswitch}][{key}]=({self.pack_letters(self.delayed1[phaseswitch][key][0])},{self.delayed1[phaseswitch][key][1]},{self.delayed1[phaseswitch][key][2]})')
                     for key in self.delayed2[phaseswitch].keys():
                         self.delayed2[phaseswitch][key]=(self.delayed2[phaseswitch][key][0],self.delayed2[phaseswitch][key][1],self.delayed2[phaseswitch][key][2]+1) # adding end of lane mark
-                        print(f'self.delayed2[{phaseswitch}][{key}]=({self.pack_letters(self.delayed2[phaseswitch][key][0])},{self.delayed2[phaseswitch][key][1]},{self.delayed2[phaseswitch][key][2]})')
+                        #print(f'self.delayed2[{phaseswitch}][{key}]=({self.pack_letters(self.delayed2[phaseswitch][key][0])},{self.delayed2[phaseswitch][key][1]},{self.delayed2[phaseswitch][key][2]})')
         self.flush()
         maintd,td="",""
         for phaseswitch in range(2):

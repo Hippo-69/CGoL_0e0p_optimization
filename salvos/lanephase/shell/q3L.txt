@@ -41,26 +41,77 @@ e-4 o-8 o-6 e6 b-6 o7 b2 o11 -- *
 e10 e7 b7 b-4 b5 b-1 b-13 b-10 -- =
 o-15 e-11 b-7 b-15 b-6 -- o-15 OK
 e-10 o4 o-2 b10 b2 b11 b13 b5 b-4 b5 -- *
-e4 e-1 o9 e7 b-2 b7 b-4 -- *
-o-7 o2 b11 b3 b12 -- *
+e4 -- prepare 6165 -> 0
+WF20 -- 6165 -> 0
+e-1 o9 e7 b-2 b7 b-4 -- *
+o-7 o2 --prepare 6161 -> 7
+WH24 -- 6161 -> 7
+b11 b3 b12 -- *
 e13 o-1 o5 b-7 b-14 b-5 b-10 b-5 b-4 e-11 -- * b-11 crushes
 o-2 b6 b4 b9 b1 e10 -- *
-o9 o4 b-14|b-7|b-4|b-3 e-1 e6 b-3 b6 b-5 -- *
+o9 o4 b-14|b-7|b-4|b-3 e-1 e6 b-3 b6 b-5 -- * -- prepare 6146 -> 0
+WF20 -- 6146 -> 0
+WG06 -- 6145 -> 7
+WG22 -- 6144 -> 7
+WH38 -- 6143 -> 7
+WF24 -- 6142 -> 0
+WE10 -- prepare 6140 -> 0 (using 0 encoding)
+WE26 -- 6140 -> 0
+WF42 -- prepare 6136 -> 7 (using 0 encoding)
+WH28 -- 6136 -> 7
+WE14 -- prepare 6134 -> 0 (using 0 encoding)
+WF30 -- 6134 -> 0
+WH16 -- 6133 -> 7
+WF2-- 6132 -> 0
 o-8 o1 b10 b2 b11 -- *
-o12 e-2 e4 b-8 b-15 b-6 b2 b0 b-11|b-8|b-7 b-4 b-11 -- * b-15 is OK
-o-2 o-1 e4 o2 e-15 e-9 b-8 e1 -- o-15 crushes
+o12 e-2 e4 b-8 b-15 b-6 -- prepare 6125 -> 0
+WE-8 -- 6125 -> 0
+WE8 -- prepare 6123 -> 7 (using 0 encoding)
+WH24 -- 6123 -> 7
+WE10 -- 6122 -> 0
+WF26 -- prepare 6120 -> 0 (using 0 encoding)
+WF12 -- 6120 -> 0
+WE-2 -- prepare 6116 -> 0 (using 0 encoding)
+WF14 -- 6116 -> 0
+WE0  -- prepare 6114 -> 0 (using 0 encoding)
+WE16 -- 6114 -> 0
+b2 b0 b-11|b-8|b-7 b-4 b-11 -- * b-15 is OK
+o-2 o-1 e4 o2 e-15 e-9 b-8 -- prepare 6106 -> 7
+WH52 -- 6106 -> 7
+WH38 -- 6105 -> 7
+WF24 -- 6104 -> 0
+WE10 -- 6103 -> 0
+WH26 -- 6102 -> 7
+WF12 -- 6101 -> 0
+e1 -- o-15 crushes
 o-1 o2 b2 b-2 b7 b-4 -- *
 e-7 o11 o-1 b8 b9 b3 b12 -- *
 e13 o-1 o5 b-7 b-14 b-5 -- *
 b-2 b-3 b5 b12 -- boat 5_16_-8 ott SSSW to NEEE
-b-8 b-6 b-12 b-7 b-12|b-8|b-7 b9 b8 b7 b6 b5 b4 b13 b2 b7|b8|b9|b10|b11|b12 b12 b11 b13 b36 b38 o36 e40 b37 b42 b35 b40|b41|b42|b43|b44 b70 b70 -- *
+b-8 b-6 b-12 -- prepare 6066 -> 0
+WE08 -- 6066 -> 0
+WF24 -- prepare 6064 -> 0 (using 0 encoding)
+WF10 -- 6064 -> 0
+b-7 b-12|b-8|b-7 b9 b8 b7 b6 b5 b4 b13 b2 b7|b8|b9|b10|b11|b12 b12 b11 b13 b36 -- prepare 6056 -> 0
+WF76 -- 6056 -> 0
+WF62 -- prepare 6054 -> 0 (using 0 encoding)
+WF48 -- 6054 -> 0
+b38 o36 e40 b37 b42 b35 b40|b41|b42|b43|b44 b70 b70 -- *
 e73 o80 o97 o95 o111 b118 b107 b120 b121 -- *
 o133 o136 o143 o136 o157 b145|b146|b147|b148|b149|b150 b200 -- *
 e196 b211 b216|b219|b220 o213 b221 o219 b211 e232 b278 -- *
-e274 b289 b294|b297|b298 o291 b299 o297 b289 e310 b356 -- *
-e352 b367 b372|b375|b376 o369 b377 o375 b367 e388 b425 b418 -- *
+e274 b289 -- prepare 6035 -> 0
+WF348 -- 6035 -> 0
+b294|b297|b298 o291 b299 o297 b289 e310 b356 -- * prepare 6031 -> 0
+WF412 -- 6031 -> 0
+e352 b367 b372|b375|b376 o369 b377 o375 b367 e388 -- prepare 6025 -> 0
+WF416 -- 6025 -> 0
+b425 b418 -- *
 o426 o439 b451
-e443 w42 LH448 --fast pull
+e443 -- fast pull start, prepare 6021 -> 0
+w6 -- a
+WF450 -- 6021 -> 0
+w27 LH448 --fast pull
 b453 b445 o462 o447 b458 b453 b457|b465 b484 -- * SSSW finish
 -- cleanup (making oriented target at an exact place
 --SWWW build slow2ott90 from SSSS to NNNE (till 4q)

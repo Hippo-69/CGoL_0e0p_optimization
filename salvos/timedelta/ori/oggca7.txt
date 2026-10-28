@@ -169,8 +169,8 @@
  152 138 129 221 --c4
  120 144 132 107 --c5 
  93 92 163 --c6 
- 165 144 165 125 115 177 225 90 107 206 156 96 104 210 151 199 210 181 924 --c7
- 183 138 125 -- to prevent collision with signal traveling NW (ori started earlier to continue at the same time)
+ 165 144 165 125 115 177 225 90 107 206 156 96 104 210 151 199 210 181 4884 --c7
+ 183 138 125 -- to prevent collision with signal traveling NW and with 0state speedup (ori started earlier to continue at the same time)
  --c8
  92 117 138 137 221 172 92 134 174 92 134 118 96 240 96 280 92 134 114 138 217 221 196 92 134 102 92 134 90 138 137 219 -- *
  90 138 185 221 96 138 125 95 196 152 108 138 138 129 219 -- *

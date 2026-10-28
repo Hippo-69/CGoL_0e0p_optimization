@@ -567,7 +567,7 @@ local function DNA_loop()
       +gpo.boat.t(21, -61, gp.flip) -- start SE construction
       +gpo.boat.t(26, -66, gp.flip) -- start SW construction
       +gpo.boat.t(31, -71, gp.flip)).state(build_child_shell_state) -- start NW construction
-     +(gpo.boat.t(36, -75, gp.rccw) -- delay to fill the DNA in NW as well (absorber of 3 gliders of the same phase/2 of different)
+     +(gpo.boat.t(36, -75, gp.rccw) -- delay to fill the DNA in NW as well (absorber of 3 gliders of the same phase/2 of different ... getting 32DNA's for 2halfgenerations)
       +gpo.boat.t(73, -131, gp.flip) -- destroy the eater at the end of 0 speedup
       +gpo.eater.t(76, -117, gp.flip_y) -- catching late "speedup" gliders
       ).state(clock_logic_state) -- delay to fill the DNA in NW as well
@@ -797,10 +797,11 @@ o$49bo26$6b3o4$b2o$o2bo$b2o$9bo$8bobo$7bobo$7b2o4$25b2o$24bobo$23bobo$
  ).t(973-innerquadsize,-458)
  +
  (NW_part.t(-47,0).state(NW_clock_state)+NW_partSoD.t(-46,1).state(SoD_state)+gpo.glider[1+2].t(-241+95-6+75115,-105+95+13+75115).state(active_state)
-  +(boatsemisnark.state(clock_logic_state)+boatsemisnark_SoD.state(SoD_state)+semisnarkready).t(3-1,97+1)
+  +(boatsemisnark.state(clock_logic_state)+boatsemisnark_SoD.state(SoD_state)+semisnarksemi).t(3-1,97+1)
   +(gpo.boat.t(35-1, 87+1, gp.flip) -- read state alarm clock gun start (we can use other barel of this gun instead)
    +gpo.pond.t(38, 80) --
    ).state(send_DNA_state)
+   +(gpo.block.t(24, 112)).state(comment_state) --it would be active, but I do not want to delay the startup by 2^{24}
   +gpo.boat.t(24, 91, gp.rccw).state(SoD_state) -- stops semisnark series destroyal
  ).t(-5069-innerquadsize,-6501)
 end
@@ -930,8 +931,9 @@ g.setrule("LifeHistory64")
 --local _0e0p_cells = _0e0p_cellF+_0e0p_cellF.t(-halfsize,-halfsize) +_0e0p_cellplan.t(halfsize,-halfsize) +_0e0p_cellF.t(halfsize,halfsize)+_0e0p_cellF.t(-halfsize,halfsize) +input_gen()
 local _0e0p_cells = _0e0p_cellF +_0e0p_cellplan.t(-halfsize,-halfsize) +_0e0p_cellplan.t(halfsize,-halfsize) +_0e0p_cellplan.t(halfsize,halfsize)+_0e0p_cellplan.t(-halfsize,halfsize) +input_gen()
 _0e0p_cells.display("0e0pcells")
-g.setcell(-349354,-489,0); g.setcell(-349353,-488,0) -- state 1
+g.setcell(-349354,-489,0); g.setcell(-349353,-488,0) -- metacell state 1
 g.setcell(-354953,-6445,1); g.setcell(-354952,-6445,1); g.setcell(-354953,-6444,1); g.setcell(-354938,-6434,0) -- central clocks started
+g.setcell(-354972,-6403,1); g.setcell(-354971,-6403,1); g.setcell(-354972,-6402,1); g.setcell(-354955,-6420,0); g.setcell(-354953,-6421,0); g.setcell(-354954,-6418,0); g.setcell(-354952,-6419,0) -- start in sync with future cells
 --_0e0p_cellF.display("0e0pcellWithoutDNA")
 --cell(true).display("0e0pshell")
 g.setbase(2)

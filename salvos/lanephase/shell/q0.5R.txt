@@ -1,6 +1,6 @@
 r 
 e79 b81 b75 o90 o90 o88 o69 e71 e67 b63|b65|b68 b61|b62|b63|b64|b65 o57 b32|b34|b37
-t760
+t760 -- makes target block on current side
 -- divisions at (local) p1 boundaries * better version = equal versions
 b756 o760 o770 -- =
 b761 b768 e759 o769 o761 e760 -- *
@@ -45,4 +45,4 @@ e769 b745 b752 o744 o728 o720 o717 o715 b719 b719 o720 b732|b733|b734|b735|b736 
 b713 b722|b723|b724|b725|b726|b727 o741 e731 o730 b737|b738|b739|b740|b741 o746 e736 e736
 K726 -- claenup around the SimkinGun
 w834
--- q0.5R end 1049008
+-- q0.5R end

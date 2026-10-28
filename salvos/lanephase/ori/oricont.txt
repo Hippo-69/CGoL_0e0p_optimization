@@ -257,7 +257,7 @@ o263 --c4
 e264 --c5 
 e269 --c6 
 o261 --c7
-w31 -- to prevent collision with signal traveling NW (ori started earlier to continue at the same time)
+w64 -- to prevent collision with signal traveling NW and with 0state speedup (ori started earlier to continue at the same time)
 o261 --c8
 b259 -- *
 e262 o266 o276 b278 b272|b273 b270 b275|b278|b279 b298 b308 b299|b300|b303 b299 b301 b295 -- *

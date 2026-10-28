@@ -14,7 +14,7 @@ b497 o493 b508 b513|b516|b517 e510 b518 e516 b508 o529 -- *
 b575 e575 o577 
 w5 o-3 -- 2q SSSW build start
 e37 -- interruption ... end of SSWW for o-3 timing
---b28|b29|b30|b31|b32|b33 --b33 -- shift 0.2q construction (future input lane blocking delay ott180) is obsolete, but required for o-3 timing :( ... now it destroys 
+--b28|b29|b30|b31|b32|b33 --b33 -- shift 0.2q construction (future input lane blocking delay ott180) is obsolete, but required for o-3 timing :( ... now it destroys
 -- SSSW construction continues
 b-8 o0 b5 o7 e16 -- *
 b32 e28 e30 o21 o21 e30 o15 -- *
@@ -102,7 +102,13 @@ e592 b596|b597|b598|b599|b600|b601 b596 b596 e592 o582 e590 e596 e592 o557 o562 
 e540|e541|o544|o545 e539 o552 e557 b561 b558 b577|b580 e576 o563 e566 b544|b548|b549|b551|b554
 o552 e562 e549|e550 e555 o563 e556 b560 o561 b566 o560 e557 o556 e567 o562 o558 b571
 b560|b567|b570 o574 e572 e563 e561 o565|o566 b588|b589|b590|b591 b610 o607 e599 o593 e610 o610
-b604|b607 e608 o608 b596 o586 o556 e564 b570 b575|b578|b579 b579 o568 e586 o589 o593 b596 e598
-o586 b587 o598 o590 e592|e593|o596|o597 e597 o588 e594|e595|o590|o591 o577 e576 e587 -- SWWW construction ends (slow^2 ott from SSSW to WW remains)
-w3397
+b604|b607 e608 o608 b596 o586 o556 e564 --x
+WW566 -- prepare 7077->6
+WW560 WW554 WW548 WW542 WW536 -- 7077->6
+b570 b575|b578|b579 b579 o568 e586 o589 o593 b596 e598 o586 b587 o598 o590 e592|e593|o596|o597
+e597 o588 e594|e595|o590|o591 -- x
+w2 WW577 o577 -- prepare to 7070->4
+e576 --7070->4
+e587 -- SWWW construction ends (slow^2 ott from SSSW to WW remains)
+v3387
 -- q2L end

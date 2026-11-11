@@ -1,1 +1,1 @@
-4428 -- mod 120 should be debugged to create eater EEEE well
+3878 -- 18214 -- 2048 -- just when speboe is created

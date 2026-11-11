@@ -1,1 +1,1 @@
-copy SSSEstartdelay.txt+cleanupmove.txt+move44.txt+move44.txt+move44.txt+oggca4.txt SSSE.txt
+copy SSSEstartdelay.txt+cleanupmove_0.txt+move10.txt+move44.txt+move44.txt+move44.txt+oggca4.txt SSSE.txt

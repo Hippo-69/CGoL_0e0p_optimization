@@ -321,7 +321,7 @@
  99 144 132 107 -- o-15 crushes
  105 138 125 149 92 134 134 92 134 118 92 134 130 138 125 93 92 134 -- *
  102 100 137 115 192 92 163 165 138 161 221 120 138 125 92 101 138 161 221 -- *
- 104 144 132 107 111 96 92 147 115 138 125 103 96 92 147 103 92 134 -- *
+ 104 144 132 107 111 96 92 147 115 138 125 103 96 92 147 103 92 134 -- * glider 2 times reflected pushing block to SSSE interrupting EEEE oggca. It would be nice to allow delaying it.
  130 138 137 221 112 138 125 129 138 153 221 -- boat 5_16_-8 ott SSSW to NEEE
  91 105 92 134 118 96 240 96 -- prepare 6066 -> 0
  319 163 671 96 -- 6066 -> 0
@@ -424,10 +424,10 @@
  257 161 671 96 -- 5552 -> 0
  94 163 671 96 -- prepare 5550 -> 7 (using 0 encoding)
  96 174 96 96 96 96 96 96 -- 5550 -> 7
- 319 130 115 127 158 -- prepare 5544 -> 0
- 2617 161 671 96 -- 5544 -> 0
+ 319 130 115 127 421 -- prepare 5544 -> 0
+ 2234 161 671 96 -- 5544 -> 0
  96 174 96 96 96 96 96 96 -- 5543 -> 7
- 272 91 95 177 90 154 129 165 164 97 177 225 202 127 91 97 90 109 106 95 92 135 224 154 175 147 379 201 343 202 253 103 97 153 102 90 312 201 207 217 136 131 91 129 200 106 91 312 159 130 144 90 102 134 -- EEEE SoD close input lane
+ 243 95 177 90 154 129 165 164 97 177 225 202 127 91 97 90 109 106 95 92 135 224 154 175 147 379 201 343 202 253 103 97 153 102 90 312 201 207 217 136 131 91 129 200 106 91 312 159 130 144 90 102 134 -- EEEE SoD close input lane
  1321 -- get space for long wait
  109 144 165 125 115 177 225 90 107 206 156 96 104 1250 151 199 210 181 153 139 100 97 250 105 175 138 113 110 118 105 161 170 92 110 105 104 110 90 104 125 93 90 170 90 112 118 114 105 95 135 141 93 111 90 111 90 92 312564 96 153 132 230 151 563 219 107 90 95 207 91 90 91 161 -- input blocking eater seed
  96 96 96 96 107 144 165 125 -- input blocking seed activation ott
@@ -443,9 +443,11 @@
  103 360 360 360 360 360 360 358 244 144 165 125 115 177 225 90 107 206 156 96 104 210 151 199 210 181 444 124 96 117 252 93 173 368 138 125 92 93 138 125 125 92 134 206 92 134 93 105 92 134 158 92 134 -- boat ott SSSW through SSSS to SSSE
  95 98 101 92 134 -- input lane stop invocation better color
  93 115 202 177 128 -- input lane stop ott
- --SSSS            (glider reaching SSWW to NNNN mwss seed)
- 373 102 90 -- should wait the SSWW SSSS NNNN reflection (seed activation)
- 95 291 144 144 172 -- ott EEEE->SSSS->>SSWW then ott180 >> SSSS ott >> kernel
+ --SSSS            (glider reaching SSWW to NNNN mwss seed) prepare 5016 -> 0
+ 268 121 711 96 -- 5016 -> 0 WE/WF cannot be used -13%1024 collides with the mwss activating glider
+ 257 102 90 149 120 122 -- should wait the SSWW SSSS NNNN reflection (seed activation) prepare 5014 -> 0
+ 280 161 671 96 -- 5014 -> 0
+ 96 251 144 144 172 -- ott EEEE->SSSS->>SSWW then ott180 >> SSSS ott >> kernel
  97 133 130 236 270 96 152 268 -- SoD near input lane last SSSS part
  --e-21 -- input lane stop invocation worse color
  91 144 96 96 90 128 131 92 90 109 90 93 91 90 90 90 -- Simkin OGGCA destroyal

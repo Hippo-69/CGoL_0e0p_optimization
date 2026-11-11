@@ -28,52 +28,52 @@ b407 b399 b422 b414 o429 e407 o405 o413 b413|b414|b415|b416|b417|b418 e398 e382 
 o374 b399 o399 o391|o392 o398 b397 b397 b408 b407 b395 o399 e396 b384 b395 
 b382 e381 o369 b382 -- b381 should be e381
 o382 b386 e378 -- prepare 5666 -> 0
-WF466 -- 5666 -> 0
-WF452 -- prepare 5664 -> 0 (using 0 encoding)
-WF438 -- 5664 -> 0
+WE466 -- 5666 -> 0
+WE452 -- prepare 5664 -> 0 (using 0 encoding)
+WE438 -- 5664 -> 0
 e378 e383 e378 o393 e398 o398 e404 e403|b402 e400 o392 b406 WV408 WV372 WW336 WW330 WW324 -- prepare 5656 -> 0
-WF324 -- 5656 -> 0
-WE310 -- prepare 5654 -> 0 (using 0 encoding)
-WF326 -- 5654 -> 0
+WE324 -- 5656 -> 0
+WF310 -- prepare 5654 -> 0 (using 0 encoding)
+WE326 -- 5654 -> 0
 b345 o345 e329 e330 b330 b322 e344 o339 e326 b329|b330|b331|b332|b333|b334 b334 o335 o332 e318 b305 b313 o301 e308 --b
 e304 b277 b286 e282 w3 -- prepare 5642 -> 0
-WF276 -- 5642 -> 0
-WE262 -- prepare 5640 -> 0 (using 0 encoding)
-WF278 -- 5640 -> 0
+WE276 -- 5642 -> 0
+WF262 -- prepare 5640 -> 0 (using 0 encoding)
+WE278 -- 5640 -> 0
 e285|e286|o281|o282 b290|b291|b292 o286 e294 o319 -- prepare 5635 -> 0
-WF326 -- 5635 -> 0
-WF312 -- 5634 -> 0
-WH298 -- 5633 -> 7
-WE284 -- prepare 5631 -> 0 (using 0 encoding)
-WF300 -- 5631 -> 0
+WE326 -- 5635 -> 0
+WE312 -- 5634 -> 0
+WL298 -- 5633 -> 7
+WF284 -- prepare 5631 -> 0 (using 0 encoding)
+WE300 -- 5631 -> 0
 e280 b284 b288 b262 o258
 e257|e258|o261|o262 b266|b267|b268|b269|b270|b271 w3 -- prepare 5625 -> 0
-WF274 -- 5625 -> 0
+WE274 -- 5625 -> 0
 e262 o256 b222|b223|b226|b233 b235 b244 -- prepare 5622 -> 0
-WF262 -- 5622 -> 0
-WH248 -- 5621 -> 7
-WE234 -- 5620 -> 0
+WE262 -- 5622 -> 0
+WL248 -- 5621 -> 7
+WF234 -- 5620 -> 0
 e240 e243|e244|o239|o240 b248|b249|b250|b251|b252 o244 e238 b226 o222 e221|e222|o225|o226
 b230|b231|b232|b233|b234 e226 o220 b207 e204 e207|e208|o203|o204 b212|b213|b214|b215|b216 o208
 e202 b189 o186 e185|e186|o189|o190 b194|b195|b196|b197|b198 e190 o184 b171 e168 --g
 e171|e172|o167|o168 b176|b177|b178|b179|b180 o172 e166 w2 WW160 -- prepare 5604 -> 0
-WF156 -- 5604 -> 0
-WF142 -- 5603 -> 0
+WE156 -- 5604 -> 0
+WE142 -- 5603 -> 0
 b135 b128 b134 o130 o118 e145 b129 e109 --h
 b110 o110 o95 o105 o101 e116 e114 e83 --i
 A62 -- ott starting salvo
 --G282 -- EEEE salvo construction otts
 GA282 -- prepare 5562 -> 0
-WF204 -- 5562 -> 0
-WF190 -- prepare 5560 -> 0 (using 0 encoding)
-WF176 -- 5560 -> 0
+WE204 -- 5562 -> 0
+WE190 -- prepare 5560 -> 0 (using 0 encoding)
+WE176 -- 5560 -> 0
 GB168 l e154|e155|e1156|o157|o158|o159 r o179|o180|o181|e182|e183|e184 GC174 w2 -- prepare 5552 -> 0
-WF152 -- 5552 -> 0
-WE138 -- prepare 5550 -> 7 (using 0 encoding)
-WH154 -- 5550 -> 7
-l LM144 w2 -- prepare 5544 -> 0
-WF728 -- 5544 -> 0
-WH714 -- 5543 -> 7
+WE152 -- 5552 -> 0
+WF138 -- prepare 5550 -> 7 (using 0 encoding)
+WL154 -- 5550 -> 7
+l LM144 WW200 -- prepare 5544 -> 0
+WE728 -- 5544 -> 0
+WL714 -- 5543 -> 7
 F692 -- EEEE SoD close input lane
 WW866 -- get space for long wait
 v2676

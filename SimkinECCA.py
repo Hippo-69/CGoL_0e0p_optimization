@@ -878,10 +878,23 @@ class SimkinECCAp2compiler(object):
         return maintd
 
     def compile(self, gliders): # should obtain lanes instead of gliders process individual lanes upto optional -- and add '@' marks whenever -- appeared and store the comment  (be aware on glider pair solutions)
+        autocomments = 0
         for gliderlanes in gliders.split("\n"):
             lane_parts = gliderlanes.split("--")
+            if (len(lane_parts)==2) and (lane_parts[1] == "#"):
+                autocomments = 100
             for x in lane_parts[0].split():
                 self.preprocess_glider(x)
+                if autocomments > 0:
+                    self.comments.append(x)
+                    for phaseswitch in range(2):
+                        for key in self.delayed1[phaseswitch].keys():
+                            self.delayed1[phaseswitch][key]=(self.delayed1[phaseswitch][key][0],self.delayed1[phaseswitch][key][1],self.delayed1[phaseswitch][key][2]+1) # adding end of lane mark
+                            #print(f'self.delayed1[{phaseswitch}][{key}]=({self.pack_letters(self.delayed1[phaseswitch][key][0])},{self.delayed1[phaseswitch][key][1]},{self.delayed1[phaseswitch][key][2]})')
+                        for key in self.delayed2[phaseswitch].keys():
+                            self.delayed2[phaseswitch][key]=(self.delayed2[phaseswitch][key][0],self.delayed2[phaseswitch][key][1],self.delayed2[phaseswitch][key][2]+1) # adding end of lane mark
+                            #print(f'self.delayed2[{phaseswitch}][{key}]=({self.pack_letters(self.delayed2[phaseswitch][key][0])},{self.delayed2[phaseswitch][key][1]},{self.delayed2[phaseswitch][key][2]})')
+                    autocomments -= 1
             comment = "--".join(lane_parts[1:])
             if len(comment)>0:
                 self.comments.append(comment)

@@ -1,4 +1,9 @@
 local g = golly()
+local gp = require "gplus"
+local gpt = require "gplus.text"
+local pattern = gp.pattern
+local all = pattern()
+
 local startX,startY = tonumber('10000',8),tonumber('10000',8)
 startX,startY = startX+5199791,startY+5199791
 
@@ -9,6 +14,10 @@ local function process_gap_lane(lane,type)
   end
   local shift = tonumber(string.sub(lane,1,4),8)*256
   local val = tonumber(string.sub(lane,6,6))
+  if type < 2 then
+    local text = gpt.maketext(lane,"mono")
+    all = all + text.state(4).t(startX-shift+20,startY-shift)
+  end
   for i=shift,shift+146 do
     g.setcell(startX-i+8,startY-i,1)
     g.setcell(startX-i+12+val,startY-i,1)
@@ -46,5 +55,11 @@ end
 
 process_gap_file("TLife2Mid.txt",0)
 process_gap_file("TMid2Life.txt",1)
-process_gap_file("TSet.txt",2)
+-- ^ computes texts "all"
 
+all.display("transition")
+
+process_gap_file("TLife2Mid.txt",0)
+process_gap_file("TMid2Life.txt",1)
+process_gap_file("TSet.txt",2)
+-- ^ adds graphic

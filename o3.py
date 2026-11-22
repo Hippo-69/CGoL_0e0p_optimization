@@ -12,14 +12,22 @@ parts=compiled.split("-- ignite NNNW, EE, NN allocations")
 part1=parts[0]+"-- ignite NNNW, EE, NN allocations"
 parts=parts[1].split("-- q4LEEEE end")
 part2=parts[0]+"-- q4LEEEE end"
-part2=part2[part2.find('5232')+4:]
-parts=parts[1].split("137 ")
-part3=parts[1]
+part2=part2[part2.find('23072')+5:]
+part2=part2.split("-- transition function waiting end")
+part25=part2[1][part2[1].find('96'):]
+#print("!!!!A"+part25+"!!!!")
+while part25[:3]=='96 ':
+  part25=part25[3:]
+  #print("!!!!B"+part25+"!!!!")
+part25=part25[part25.find(' ')+1:]
+#print("!!!!C"+part25+"!!!!")
+with open('salvos/timedelta/EEEE.txt','w') as f:
+    f.write(compiled)
 with open('salvos/timedelta/oggca3part1.txt','w') as f:
     f.write(part1)
 with open('salvos/timedelta/EEEE2.txt','w') as f:
-    f.write(part2)
-with open('salvos/timedelta/EEEE3.txt','w') as f:
-    f.write(part3)
+    f.write(part2[0])
+with open('salvos/timedelta/EEEE25.txt','w') as f:
+    f.write(part25)
 #simkinecca.convert_to_speboe()
 

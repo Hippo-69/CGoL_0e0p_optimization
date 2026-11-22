@@ -1,3 +1,4 @@
+w1
 LH42 -- should wait the SSWW SSSS EEEE reflection original L emissions does not work
 LK53 -- should wait both for the SSWW SSSS EEEE reflection as well as for b42
 --SSSS o=4q, d=4q (glider reaching SSWW to EEEE ott)
@@ -9,6 +10,7 @@ l t22 b27 b19 b16 b34 b20 b26 -- boat ott SSSW through SSSS to SSSE
 b-24 -- input lane stop invocation better color
 R-24 -- input lane stop ott
 --SSSS            (glider reaching SSWW to NNNN mwss seed) prepare 5016 -> 0
+--#
 WR20 -- 5016 -> 0 WE/WF cannot be used -13%1024 collides with the mwss activating glider
 r e42 WW42 WW42 WV42 -- should wait the SSWW SSSS NNNN reflection (seed activation) prepare 5014 -> 0
 WE52 -- 5014 -> 0

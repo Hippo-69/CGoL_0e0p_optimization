@@ -99,15 +99,17 @@
  269 138 161 219 95 171 138 125 213 92 134 154 138 153 221 148 92 134 126 92 134 98 138 125 101 96 224 96 248 92 134 158 92 134 90 138 161 221 -- *
  100 92 134 110 92 134 214 92 134 95 163 138 125 92 99 196 136 211 -- *
  287 92 134 126 92 134 94 92 163 -- * two blocks away from future gliders waiting for the time to build mwws seed, ott to kernel openning and a shell splitter
- 165 144 165 125 115 177 225 90 107 206 156 96 104 210 151 199 210 181 22644 --b-19 b-21|b-16 o-21 o-6 -- done at 0L to prevent collision of o-6
- 124 96 105 96 92 147 151 92 134 118 92 134 -- SSWW ott180 built and invoked %
+ 165 144 165 125 115 177 225 90 107 206 156 96 104 210 151 199 210 181 22644 --b-19 b-21|b-16 o-21 o-6 -- done at 0L to prevent collision of o-6	
+ 124 96 105 96 92 147 151 92 134 118 92 134 -- SSWW ott180 built and invoked fast pull starts%
  -- adjustable delay for a long pull
- 157 105 -- w515 -- w1 delaying long boat positioning !530
- 225 179 138 125 -- for ott180 for input lane blocking seed
- -- SSWW building ott180 for kernel openning delay ... ott would be probably shifted on WWWW-SSSS diagonal (w3409 gives us plenty of options ... but lanes > 45 are blocked! (gliders 51  and 63))
- 117 92 134 93 109 138 161 221 212 92 134 -- to longboat with better color
- 194 138 125 125 92 134 -- mwss seed should go temporarily away
- 190 92 134 128 185 129 96 138 125 121 138 125 157 92 134 182 92 134 94 92 163 161 100 137 115 -- *
+ 226 138 125 125 92 134 -- mwss seed should go temporarily away
+ -- start of build of NW part of otts delaying stop of shell input
+ 190 92 134 94 92 163 203 185 129 152 138 169 219 120 185 129 182 185 129 108 92 134 93 100 101 92 134 134 92 134 150 92 134 126 92 134 136 96 92 147 96 185 96 92 147 143 92 134 -- LGo-13 LGb-39 LEb-41|b-36
+ 136 96 92 147 151 92 134 112 196 128 178 92 134 120 96 92 147 135 92 134 -- LGo-39 LEo-34 LDe-38 LEo-34 LGb-41
+ 168 96 92 147 129 196 128 148 96 92 147 151 92 134 168 96 92 147 121 96 92 147 153 96 92 147 135 92 134 -- LGo-35 LDe-34 LGo-41 LEo-36 LGo-31 LGo-37 LGb-35 LEb-34
+ 152 96 92 147 161 96 92 147 119 90 109 140 205 168 92 134 142 92 134 118 92 134 112 196 128 194 92 134 118 100 137 115 128 92 134 126 92 134 176 96 92 147 153 96 92 147 121 96 92 147 151 92 134 136 96 92 147 -- LGo-33 LGb-29 LFe-37 LEe-33|e-32|e-31|o-36|o-35|o-34 LEo-32 LEo-36 LDe-40 LEo-32 LJe-31 LEb-36 LEb-38|b-33 LGb-31 LGb-29 LGb-35 LEb-30 LGb-33
+ 119 100 137 115 -- LJe-31 phase depends on q4 glider ... end of build of NW part of otts delaying stop of shell input
+ 376 92 134 128 185 129 96 138 125 121 138 125 157 92 134 182 92 134 94 92 163 161 100 137 115 -- *
  119 149 138 185 219 -- =
  118 92 134 118 92 134 130 138 121 219 112 185 129 134 196 152 108 -- *
  194 138 119 163 -- =
@@ -196,32 +198,138 @@
  178 138 137 219 122 138 129 219 114 138 145 219 134 92 134 -- =
  93 109 138 121 221 91 109 138 145 221 196 92 134 -- *
  152 196 136 211 -- SSWW ott180 not finished, e37 delayed for timing reasons ...
- 211 144 165 125 115 177 225 90 107 206 156 96 104 1250 151 199 210 181 153 139 100 97 250 105 175 138 113 110 118 105 161 170 92 110 105 104 110 90 104 125 93 90 170 90 112 118 114 105 95 135 141 93 111 90 111 90 92 235764 96 -- q1L end
- 411 92 134 -- 2q SWWW build start
+ --#
+ 211 144 165 125 115 177 225 90 107 206 156 96 104 210 151 199 210 181 96564 --w828
+ -- to be changed
+ 116 96 179 138 125 --LK-25
+ -- end of fast pull
+ 133 92 134 --LE-26
+ 96 196 128 --LD-34
+ 188 185 129 --e-22
+ 140 100 137 115 --LJ-29
+ 160 92 134 --LE-26
+ 94 92 134 --LE-36
+ --b-19
+ 162 138 121 221 --b-20
+ 132 92 134 --LE-26
+ -- LEo-26 LDe-34 LJe-29 LEb-26 LEo-36 LEb-26
+ 128 196 128 --LD-26
+ 154 92 134 --LE-28
+ 110 92 134 --LE-34
+ 134 100 137 115 --LJ-29
+ --o-23
+ 132 138 145 221 --e-18
+ 158 185 129 --e-12
+ -- LDe-26 LEo-28 LEb-38|b-37|b-34 LJe-29 phase depends on q4 glider ... otts on path delaying stop of shell input
+ 347 --WW40
+ 109 144 165 125 115 177 225 90 107 206 156 96 104 210 151 199 210 181 117204 --w1000
+ -- to be changed
+ -- q1L end
+ --l
+ 395 92 134 --o90
+ -- 2q SWWW build start
  -- split and build ott on one version ... the other version is base of SWWW
+ --b77
  -- split for construction/ott
- 95 187 138 137 221 -- slow2 ott90 from SSSW to WW created
+ 95 187 138 137 221 --b80
+ --b73
+ -- slow2 ott90 from SSSW to WW created
  -- 164-187 blocked at SSSS ... not after change of kernel openning strategy
- 91 117 138 281 219 104 196 152 108 280 196 152 108 114 138 121 219 232 185 129 -- *
+ 91 117 138 281 219 --b111
+ --b100
+ 104 196 152 108 --b105|b106|b107|b108|b109|b110
+ --b134
+ 280 196 152 108 --b141
+ --b135
+ 114 138 121 219 --e133
+ 232 185 129 --e158|e159
+ --o155
+ -- *
  -- b179 -- SSSS 164-177 remain blocked
- 136 138 249 219 98 138 185 221 136 138 125 103 185 129 220 92 134 104 185 129 156 92 134 -- *
- 178 138 313 219 98 138 185 221 136 138 125 103 185 129 220 92 134 104 185 129 156 92 134 -- *
- 178 138 313 219 98 138 185 221 136 138 125 103 185 129 220 92 134 104 185 129 156 92 134 -- *
- 178 138 313 219 98 138 185 221 136 138 125 103 185 129 220 92 134 104 185 129 156 92 134 -- *
- 178 138 313 219 98 138 185 221 136 138 125 103 185 129 220 92 134 104 185 129 156 92 134 178 138 125 -- *
- 281 138 129 219 122 138 125 103 358 -- 2q SSSW build start
- 231 90 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 115 138 289 219 -- interruption ... end of SSWW for o-3 timing
+ 136 138 249 219 --b185
+ --o181
+ 98 138 185 221 --b196
+ 136 138 125 --b201|b204|b205
+ 103 185 129 --e198
+ 220 92 134 --b206
+ 104 185 129 --e204
+ 156 92 134 --b196
+ --o217
+ -- *
+ 178 138 313 219 --b263
+ --o259
+ 98 138 185 221 --b274
+ 136 138 125 --b279|b282|b283
+ 103 185 129 --e276
+ 220 92 134 --b284
+ 104 185 129 --e282
+ 156 92 134 --b274
+ --o295
+ -- *
+ 178 138 313 219 --b341
+ --o337
+ 98 138 185 221 --b352
+ 136 138 125 --b357|b360|b361
+ 103 185 129 --e354
+ 220 92 134 --b362
+ 104 185 129 --e360
+ 156 92 134 --b352
+ --o373
+ -- *
+ 178 138 313 219 --b419
+ --o415
+ 98 138 185 221 --b430
+ 136 138 125 --b435|b438|b439
+ 103 185 129 --e432
+ 220 92 134 --b440
+ 104 185 129 --e438
+ 156 92 134 --b430
+ --o451
+ -- *
+ 178 138 313 219 --b497
+ --o493
+ 98 138 185 221 --b508
+ 136 138 125 --b513|b516|b517
+ 103 185 129 --e510
+ 220 92 134 --b518
+ 104 185 129 --e516
+ 156 92 134 --b508
+ 178 138 125 --o529
+ -- *
+ --b575
+ 281 138 129 219 --e575
+ 122 138 125 --o577
+ 103 358 --w5
+ --o-3
+ -- 2q SSSW build start
+ 231 90 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 115 138 289 219 --e37
+ -- interruption ... end of SSWW for o-3 timing
  --b28|b29|b30|b31|b32|b33 --b33 -- shift 0.2q construction (future input lane blocking delay ott180) is obsolete, but required for o-3 timing :( ... now it destroys
  -- SSSW construction continues
- 95 119 92 134 166 92 134 114 138 125 105 138 161 221 -- *
- 220 92 134 96 185 129 174 185 129 112 138 125 97 138 161 221 -- *
- 93 203 138 121 219 160 185 129 -- splitter SSWW,SSSS to SS created and hit (a target remains)
+ 95 119 92 134 --b-8
+ 166 92 134 --o0
+ 114 138 125 --b5
+ --o7
+ 105 138 161 221 --e16
+ -- *
+ 220 92 134 --b32
+ 96 185 129 --e28
+ 174 185 129 --e30
+ 112 138 125 --o21
+ --o21
+ 97 138 161 221 --e30
+ --o15
+ -- *
+ 93 203 138 121 219 --b13
+ 160 185 129 --b20
+ -- splitter SSWW,SSSS to SS created and hit (a target remains)
  -- neighborhood of 20 is forbidden (14-26) till 3q
  -- neighborhood of -22 is already forbidden (-28-14) till 3.9 and then (honeyfarm around unless constuction of input lane blocking seed starts)
  -- neighborhood of 51 is already forbidden (45-57) till 4q NNNN
  -- neighborhood of 63 is already forbidden (57-69) till 4q EEEE
  -- neghborhood of 20 already blocked at .2q (somewhere between SSSW and SSWW)
- 92 92 134 106 138 129 219 114 138 145 219 130 138 137 219 -- *
+ 92 92 134 --b-4
+ 106 138 129 219 114 138 145 219 130 138 137 219 -- *
  112 185 129 136 138 137 221 140 92 134 166 92 134 -- *
  --b27 -- removes block on path to WWWW slow^2 ott (could be removed by construction instead) obsolete
  104 357 -- compensates for b33->b28..b33 and b27 changes
@@ -451,14 +559,14 @@
  319 130 115 127 421 -- prepare 5544 -> 0
  2234 161 671 96 -- 5544 -> 0
  96 174 96 96 96 96 96 96 -- 5543 -> 7
- 272 91 95 177 90 154 129 165 164 97 177 225 202 127 91 97 90 109 106 95 92 135 224 154 175 147 379 201 343 202 253 103 97 153 102 90 312 201 207 217 136 131 91 129 200 106 91 312 159 130 144 90 102 134 -- EEEE SoD close input lane
+ 243 95 177 90 154 129 165 164 97 177 225 202 127 91 97 90 109 106 95 92 135 224 154 175 147 379 201 343 202 253 103 97 153 102 90 312 201 207 217 136 131 91 129 200 106 91 312 159 130 144 90 102 134 -- EEEE SoD close input lane
  1321 -- get space for long wait
  109 144 165 125 115 177 225 90 107 206 156 96 104 1250 151 199 210 181 153 139 100 97 250 105 175 138 113 110 118 105 161 170 92 110 105 104 110 90 104 125 93 90 170 90 112 118 114 105 95 135 141 93 111 90 111 90 92 312564 96 153 132 230 151 563 219 107 90 95 207 91 90 91 161 -- input blocking eater seed
  96 96 96 96 107 144 165 125 -- input blocking seed activation ott
  113 97 90 91 295 -- another input blocking seed activation ott
  --SSSS o=d~3.9q   (sync targeted glider from WWSS) build 180ott SSSS to SSSS "part" of the future "input lane blocking seed"
  -- q3.9L end
- 91 90 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 105 198 105 -- should wait the SSWW SSSS EEEE reflection original L emissions does not work
+ 99 112 90 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 96 105 198 105 -- should wait the SSWW SSSS EEEE reflection original L emissions does not work
  147 138 125 -- should wait both for the SSWW SSSS EEEE reflection as well as for b42
  --SSSS o=4q, d=4q (glider reaching SSWW to EEEE ott)
  --EEEE o=8q, d=4q slow^2 reflectors to NNNE, and NEEE created
@@ -468,13 +576,24 @@
  95 98 101 92 134 -- input lane stop invocation better color
  93 115 202 177 128 -- input lane stop ott
  --SSSS            (glider reaching SSWW to NNNN mwss seed) prepare 5016 -> 0
- 268 121 711 96 -- 5016 -> 0 WE/WF cannot be used -13%1024 collides with the mwss activating glider
- 257 102 90 149 120 122 -- should wait the SSWW SSSS NNNN reflection (seed activation) prepare 5014 -> 0
- 280 161 671 96 -- 5014 -> 0
- 96 251 144 144 172 -- ott EEEE->SSSS->>SSWW then ott180 >> SSSS ott >> kernel
- 97 133 130 236 270 96 152 268 -- SoD near input lane last SSSS part
+ --#
+ 268 121 711 96 --WR20
+ -- 5016 -> 0 WE/WF cannot be used -13%1024 collides with the mwss activating glider
+ --r
+ 257 102 90 --e42
+ 149 --WW42
+ 120 --WW42
+ 122 --WV42
+ -- should wait the SSWW SSSS NNNN reflection (seed activation) prepare 5014 -> 0
+ 280 161 671 96 --WE52
+ -- 5014 -> 0
+ 96 251 144 144 172 --U54
+ -- ott EEEE->SSSS->>SSWW then ott180 >> SSSS ott >> kernel
+ 97 133 130 236 270 96 152 268 --B32
+ -- SoD near input lane last SSSS part
  --e-21 -- input lane stop invocation worse color
- 91 144 96 96 90 128 131 92 90 109 90 93 91 90 90 90 -- Simkin OGGCA destroyal
+ 91 144 96 96 90 128 131 92 90 109 90 93 91 90 90 90 --C20
+ -- Simkin OGGCA destroyal
  --SSSS            (glider reaching SSSW to SS mwss seed)
  --SSSW o=5q, d=4q (reflect glider from SSSS to NEEE)
  --SWWW o=7q, d=4q (reflect glider from SSSS to NNNE)

@@ -53,6 +53,8 @@ local function process_gap_file(filename,type)
   until false
 end
 
+g.setlayer(0)
+g.setrule("LifeHistory64")
 process_gap_file("TLife2Mid.txt",0)
 process_gap_file("TMid2Life.txt",1)
 -- ^ computes texts "all"
@@ -63,3 +65,18 @@ process_gap_file("TLife2Mid.txt",0)
 process_gap_file("TMid2Life.txt",1)
 process_gap_file("TSet.txt",2)
 -- ^ adds graphic
+transition = g.getcells(g.getrect())
+if g.numlayers()<2 then
+ g.addlayer()
+end
+g.setlayer(1)
+g.new("transitionLF")
+g.setrule("LifeHistory64")
+g.putcells(transition)
+g.setrule("LifeHistoriesToLife")
+g.run(1)
+g.setrule("Life")
+transitionLF = g.getcells(g.getrect())
+g.open("gen.mc", false)
+g.putcells(transitionLF)
+g.save("gen.mc", "mc", false)

@@ -932,6 +932,12 @@ g.setrule("LifeHistory64")
 local _0e0p_cells = _0e0p_cellF +_0e0p_cellplan.t(-halfsize,-halfsize) +_0e0p_cellplan.t(halfsize,-halfsize) +_0e0p_cellplan.t(halfsize,halfsize)+_0e0p_cellplan.t(-halfsize,halfsize) +input_gen()
 _0e0p_cells.display("0e0pcells")
 g.setcell(-349354,-489,0); g.setcell(-349353,-488,0) -- metacell state 1
+g.setcell(-349348,-483,0); g.setcell(-349347,-482,0) -- metacell state 2
+g.setcell(-349344,-479,0); g.setcell(-349343,-478,0) -- metacell state 3
+g.setcell(-349340,-475,0); g.setcell(-349339,-474,0) -- metacell state 4
+g.setcell(-349336,-471,0); g.setcell(-349335,-470,0) -- metacell state 5
+g.setcell(-349332,-467,0); g.setcell(-349331,-466,0) -- metacell state 6
+g.setcell(-349290,-425,0); g.setcell(-349289,-424,0) -- metacell state 7
 g.setcell(-354953,-6445,1); g.setcell(-354952,-6445,1); g.setcell(-354953,-6444,1); g.setcell(-354938,-6434,0) -- central clocks started
 g.setcell(-354972,-6403,1); g.setcell(-354971,-6403,1); g.setcell(-354972,-6402,1); g.setcell(-354955,-6420,0); g.setcell(-354953,-6421,0); g.setcell(-354954,-6418,0); g.setcell(-354952,-6419,0) -- start in sync with future cells
 --_0e0p_cellF.display("0e0pcellWithoutDNA")

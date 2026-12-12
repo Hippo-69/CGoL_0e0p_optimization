@@ -10,7 +10,9 @@ local gpo = require "gplus.objects"
 local gpt = require "gplus.text"
 local pattern = gp.pattern
 
-g.open("gen.mc", false)
+local ruleName = g.getstring("Enter required rulename, file gen_<rulename>.mc should exist", "")
+
+g.open("gen_"..ruleName..".mc", false)
 local genrect=g.getrect()
 g.setrule("LifeHistory64")
 local gen=pattern(); gen.array = g.getcells({genrect[1]+5+3, genrect[2]+1+3, genrect[3]-5-3, genrect[4]-1-3})
@@ -20,7 +22,7 @@ for i=0,13 do --last glider doing cleanup
     end
 end
 gen = gen.t(0,-1)
-g.new("0e0pcells")
+g.new("0e0pcells_"..ruleName)
 
 local startX, startY = g.getpos()
 local startMag=g.getmag()

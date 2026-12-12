@@ -6,10 +6,12 @@ local pattern = gp.pattern
 
 local patt = pattern(); patt.array = g.getcells(g.getrect())
 
-g.open("0e0pcell_0xaG.mc", false)
+local ruleName = g.getstring("Enter required rulename, file 0e0pcell_<rulename>_0xaG.mc should exist", "")
+g.show("Openning ".."0e0pcell_"..ruleName.."_0xaG.mc")
+g.open("0e0pcell_"..ruleName.."_0xaG.mc", false)
 local cell=pattern(); cell.array = g.getcells(g.getrect())
 
-g.new("metapattern")
+g.new("metapattern"..ruleName)
 local DNAtimelog = 24
 local DNAFDlog = DNAtimelog-2
 local DNAloopOctavoDist = 2^(DNAFDlog-3) // 3

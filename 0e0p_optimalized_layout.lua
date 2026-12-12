@@ -932,7 +932,7 @@ g.setrule("LifeHistory64")
 --local _0e0p_cells = _0e0p_cellF+_0e0p_cellF.t(-halfsize,-halfsize)+_0e0p_cellF.t(halfsize,-halfsize)+_0e0p_cellS.t(halfsize,halfsize)+_0e0p_cellF.t(-halfsize,halfsize)
 --local _0e0p_cells = _0e0p_cellF+_0e0p_cellF.t(-halfsize,-halfsize) +_0e0p_cellplan.t(halfsize,-halfsize) +_0e0p_cellF.t(halfsize,halfsize)+_0e0p_cellF.t(-halfsize,halfsize) +input_gen()
 local _0e0p_cells = _0e0p_cellF +_0e0p_cellplan.t(-halfsize,-halfsize) +_0e0p_cellplan.t(halfsize,-halfsize) +_0e0p_cellplan.t(halfsize,halfsize)+_0e0p_cellplan.t(-halfsize,halfsize) +input_gen()
-_0e0p_cells.display("0e0pcells")
+_0e0p_cells.display("0e0pcells_"..ruleName)
 g.setcell(-349354,-489,0); g.setcell(-349353,-488,0) -- metacell state 1
 g.setcell(-349348,-483,0); g.setcell(-349347,-482,0) -- metacell state 2
 g.setcell(-349344,-479,0); g.setcell(-349343,-478,0) -- metacell state 3

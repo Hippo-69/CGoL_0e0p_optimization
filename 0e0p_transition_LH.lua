@@ -15,6 +15,8 @@ if g.numlayers()<2 then
  g.addlayer()
 end
 
+rulepartfile = nil
+ 
 local noChangeWrite=True
 local noRewrite=True
 --type 0 Life2Mid, 1 Mid2Rule, 2 Encoding and current value (if commented)
@@ -45,6 +47,9 @@ local function process_gap_lane(lane,type)
   end
   if type == 1 then
     RuleUsed[shift]=val
+    if rulepartfile ~= nil then
+      rulepartfile:write(string.sub(lane,3,3)..",anyMid2,anyMid3,"..string.sub(lane,2,2)..","..string.sub(lane,1,1)..","..string.sub(lane,4,4)..",anyMid7,anyMid8,anyMid9,"..string.sub(lane,6,6).."\n")
+    end
   elseif type == 2 then
     orival = val
     if val % 7 == 0 and RuleUsed[shift]~=nil then
@@ -114,9 +119,21 @@ process_gap_file("TMid2"..ruleName..".txt",1)
 
 all.display("transition")
 
+rulepartfile = io.open("meta"..ruleName..".rule",'r')
+if rulepartfile == nil then
+  rulepartfile = io.open("meta"..ruleName..".rule",'w')
+else
+  rulepartfile = nil
+end
+
 process_gap_file("TLife2Mid.txt",0)
 process_gap_file("TMid2"..ruleName..".txt",1)
 process_gap_file("TSet.txt",2)
+
+if rulepartfile then
+  rulepartfile:close()
+  rulepartfile = nil
+end
 
 -- ^ adds graphic
 transition = g.getcells(g.getrect())

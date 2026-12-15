@@ -110,6 +110,7 @@ else
 end
 
 g.setlayer(0)
+g.new("Transition processing")
 g.setrule("LifeHistory")
 process_gap_file("TLife2Mid.txt",0)
 process_gap_file("TMid2"..ruleName..".txt",1)

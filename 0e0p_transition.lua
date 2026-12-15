@@ -107,6 +107,7 @@ local function process_gap_file(filename,type)
 end
 
 g.setlayer(0)
+g.new("Transition processing")
 g.setrule("LifeHistory64")
 process_gap_file("TLife2Mid.txt",0)
 process_gap_file("TMid2"..ruleName..".txt",1)

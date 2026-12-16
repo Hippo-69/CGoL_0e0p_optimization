@@ -43,15 +43,19 @@ for i=1,#all3x3g1,step do
   end
  end
 end
-metarange=g.getrect()
-for x=metarange[1],metarange[1]+metarange[3]-1 do
- for y=metarange[2],metarange[2]+metarange[4]-1 do
-  metafrom=tostring(g.getcell(x+1,y+1))..tostring(g.getcell(x+1,y))..tostring(g.getcell(x,y))..tostring(g.getcell(x,y+1))
-  if RuleUsed[metafrom]==nil then
-   RuleUsed[metafrom]=0
-   rulefile:write(metafrom.."\t0\n")
-  end
+local gapfile =  io.open("TMid2BS.txt",'r')
+local gaplane
+repeat
+ gaplane=gapfile:read()
+ if not gaplane then
+  gapfile:close()
+  break
  end
-end
+ metafrom = string.sub(gaplane,1,4)
+ if RuleUsed[metafrom]==nil then
+  RuleUsed[metafrom]=0
+  rulefile:write(metafrom.."\t0\n") -- == gaplane
+ end
+until false
 rulefile:close()
 g.note("done")

@@ -2,7 +2,7 @@ local g = golly()
 local startX,startY = tonumber('10000',8),tonumber('10000',8)
 startX,startY = startX+5199791,startY+5199791
 
-local ruleName = g.getstring("Enter required rulename, if file TMid2<rulename>.txt does not exist, Life rules would be used", "")
+local ruleName = g.getstring("Enter required rulename, file TMid2<rulename>.txt should exist", "")
 
 local RuleUsed = {}
 local xorpatterns = {}

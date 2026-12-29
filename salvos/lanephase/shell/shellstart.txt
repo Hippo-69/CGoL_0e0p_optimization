@@ -396,11 +396,11 @@ e540|e541|o544|o545 e539 o552 e557 b561 b558 b577|b580 e576 o563 e566 b544|b548|
 o552 e562 e549|e550 e555 o563 e556 b560 o561 b566 o560 e557 o556 e567 o562 o558 b571
 b560|b567|b570 o574 e572 e563 e561 o565|o566 b588|b589|b590|b591 b610 o607 e599 o593 e610 o610
 b604|b607 e608 o608 b596 o586 o556 e564 --x
-WW566 -- prepare 7077->6
+WW566 -- 
 WW560 WW554 WW548 WW542 WW536 -- 7077->6
 b570 b575|b578|b579 b579 o568 e586 o589 o593 b596 e598 o586 b587 o598 o590 e592|e593|o596|o597
 e597 o588 e594|e595|o590|o591 -- x
-w2 WW577 o577 -- prepare to 7070->4
+w2 WW577 o577 -- 
 e576 --7070->4
 e587 -- SWWW construction ends (slow^2 ott from SSSW to WW remains)
 v3387
@@ -448,33 +448,33 @@ e-4 o-8 o-6 e6 b-6 o7 b2 o11 -- *
 e10 e7 b7 b-4 b5 b-1 b-13 b-10 -- =
 o-15 e-11 b-7 b-15 b-6 -- o-15 OK
 e-10 o4 o-2 b10 b2 b11 b13 b5 b-4 b5 -- *
-e4 -- prepare 6165 -> 0
+e4 -- 
 WE20 -- 6165 -> 0
 e-1 o9 e7 b-2 b7 b-4 -- *
-o-7 o2 --prepare 6161 -> 7
-WL24 -- 6161 -> 7
+o-7 o2 --
+WE24 -- 6161 -> 7
 b11 b3 b12 -- *
 e13 o-1 o5 b-7 b-14 b-5 b-10 b-5 b-4 e-11 -- * b-11 crushes
 o-2 b6 b4 b9 b1 e10 -- *
-o9 o4 b-14|b-7|b-4|b-3 e-1 e6 b-3 b6 b-5 -- * -- prepare 6146 -> 0
+o9 o4 b-14|b-7|b-4|b-3 e-1 e6 b-3 b6 b-5 -- * -- 
 WE20 -- 6146 -> 0
-WM06 -- 6145 -> 7
-WM22 -- 6144 -> 7
-WL38 -- 6143 -> 7
+WF06 -- 6145 -> 7
+WF22 -- 6144 -> 7
+WE38 -- 6143 -> 7
 WE24 -- 6142 -> 0
 WF10 -- prepare 6140 -> 0 (using 0 encoding)
 WF26 -- 6140 -> 0
 WE42 -- prepare 6136 -> 7 (using 0 encoding)
-WL28 -- 6136 -> 7
+WE28 -- 6136 -> 7
 WF14 -- prepare 6134 -> 0 (using 0 encoding)
 WE30 -- 6134 -> 0
-WL16 -- 6133 -> 7
+WE16 -- 6133 -> 7
 WE2-- 6132 -> 0
 o-8 o1 b10 b2 b11 -- *
-o12 e-2 e4 b-8 b-15 b-6 -- prepare 6125 -> 0
+o12 e-2 e4 b-8 b-15 b-6 -- 
 WF-8 -- 6125 -> 0
 WF8 -- prepare 6123 -> 7 (using 0 encoding)
-WL24 -- 6123 -> 7
+WE24 -- 6123 -> 7
 WF10 -- 6122 -> 0
 WE26 -- prepare 6120 -> 0 (using 0 encoding)
 WE12 -- 6120 -> 0
@@ -483,23 +483,23 @@ WE14 -- 6116 -> 0
 WF0  -- prepare 6114 -> 0 (using 0 encoding)
 WF16 -- 6114 -> 0
 b2 b0 b-11|b-8|b-7 b-4 b-11 -- * b-15 is OK
-o-2 o-1 e4 o2 e-15 e-9 b-8 -- prepare 6106 -> 7
-WL52 -- 6106 -> 7
-WL38 -- 6105 -> 7
+o-2 o-1 e4 o2 e-15 e-9 b-8 -- 
+WE52 -- 6106 -> 7
+WE38 -- 6105 -> 7
 WE24 -- 6104 -> 0
 WF10 -- 6103 -> 0
-WL26 -- 6102 -> 7
+WE26 -- 6102 -> 7
 WE12 -- 6101 -> 0
 e1 -- o-15 crushes
 o-1 o2 b2 b-2 b7 b-4 -- *
 e-7 o11 o-1 b8 b9 b3 b12 -- *
 e13 o-1 o5 b-7 b-14 b-5 -- * glider 2 times reflected pushing block to SSSE interrupting EEEE oggca. It would be nice to allow delaying it.
 b-2 b-3 b5 b12 -- boat 5_16_-8 ott SSSW to NEEE
-b-8 b-6 b-12 -- prepare 6066 -> 0
+b-8 b-6 b-12 -- 
 WF08 -- 6066 -> 0
 WE24 -- prepare 6064 -> 0 (using 0 encoding)
 WE10 -- 6064 -> 0
-b-7 b-12|b-8|b-7 b9 b8 b7 b6 b5 b4 b13 b2 b7|b8|b9|b10|b11|b12 b12 b11 b13 b36 -- prepare 6056 -> 0
+b-7 b-12|b-8|b-7 b9 b8 b7 b6 b5 b4 b13 b2 b7|b8|b9|b10|b11|b12 b12 b11 b13 b36 -- 
 WE76 -- 6056 -> 0
 WE62 -- prepare 6054 -> 0 (using 0 encoding)
 WE48 -- 6054 -> 0
@@ -507,15 +507,15 @@ b38 o36 e40 b37 b42 b35 b40|b41|b42|b43|b44 b70 b70 -- *
 e73 o80 o97 o95 o111 b118 b107 b120 b121 -- *
 o133 o136 o143 o136 o157 b145|b146|b147|b148|b149|b150 b200 -- *
 e196 b211 b216|b219|b220 o213 b221 o219 b211 e232 b278 -- *
-e274 b289 -- prepare 6035 -> 0
+e274 b289 -- 
 WE348 -- 6035 -> 0
-b294|b297|b298 o291 b299 o297 b289 e310 b356 -- * prepare 6031 -> 0
+b294|b297|b298 o291 b299 o297 b289 e310 b356 -- * 
 WE412 -- 6031 -> 0
-e352 b367 b372|b375|b376 o369 b377 o375 b367 e388 -- prepare 6025 -> 0
+e352 b367 b372|b375|b376 o369 b377 o375 b367 e388 -- 
 WE416 -- 6025 -> 0
 b425 b418 -- *
 o426 o439 b451
-e443 -- fast pull start, prepare 6021 -> 0
+e443 -- fast pull start
 w6 -- a
 WE450 -- 6021 -> 0
 w27 LH448 --fast pull
@@ -534,6 +534,7 @@ e39 e36|e43 o26|o27|e22|e23 o34 e40 b43 -- = mwss seed SSSW through SSSS to SS a
 --SSSS end
 -- q3L end
 --WWWW d=4q cleanup of slow ott's
+
 l
 --o-25 -- ~3.9 target for ott180 for input lane blocking seed
 --b-30 b-33 b-24 b-10 -- to longboat with better color
@@ -563,53 +564,53 @@ o339 e353 o345 e343 o358 o370 o380 e386 b386 b388 o388 o388 e387 o375 o374 b384 
 b407 b399 b422 b414 o429 e407 o405 o413 b413|b414|b415|b416|b417|b418 e398 e382 e377 e379 e388
 o374 b399 o399 o391|o392 o398 b397 b397 b408 b407 b395 o399 e396 b384 b395 
 b382 e381 o369 b382 -- b381 should be e381
-o382 b386 e378 -- prepare 5666 -> 0
+o382 b386 e378 -- 
 WE466 -- 5666 -> 0
 WE452 -- prepare 5664 -> 0 (using 0 encoding)
 WE438 -- 5664 -> 0
-e378 e383 e378 o393 e398 o398 e404 e403|b402 e400 o392 b406 WV408 WV372 WW336 WW330 WW324 -- prepare 5656 -> 0
+e378 e383 e378 o393 e398 o398 e404 e403|b402 e400 o392 b406 WV408 WV372 WW336 WW330 WW324 -- 
 WE324 -- 5656 -> 0
 WF310 -- prepare 5654 -> 0 (using 0 encoding)
 WE326 -- 5654 -> 0
 b345 o345 e329 e330 b330 b322 e344 o339 e326 b329|b330|b331|b332|b333|b334 b334 o335 o332 e318 b305 b313 o301 e308 --b
-e304 b277 b286 e282 w3 -- prepare 5642 -> 0
+e304 b277 b286 e282 w3 -- 
 WE276 -- 5642 -> 0
 WF262 -- prepare 5640 -> 0 (using 0 encoding)
 WE278 -- 5640 -> 0
-e285|e286|o281|o282 b290|b291|b292 o286 e294 o319 -- prepare 5635 -> 0
+e285|e286|o281|o282 b290|b291|b292 o286 e294 o319 -- 
 WE326 -- 5635 -> 0
 WE312 -- 5634 -> 0
-WL298 -- 5633 -> 7
+WE298 -- 5633 -> 7
 WF284 -- prepare 5631 -> 0 (using 0 encoding)
 WE300 -- 5631 -> 0
 e280 b284 b288 b262 o258
-e257|e258|o261|o262 b266|b267|b268|b269|b270|b271 w3 -- prepare 5625 -> 0
+e257|e258|o261|o262 b266|b267|b268|b269|b270|b271 w3 -- 
 WE274 -- 5625 -> 0
-e262 o256 b222|b223|b226|b233 b235 b244 -- prepare 5622 -> 0
+e262 o256 b222|b223|b226|b233 b235 b244 -- 
 WE262 -- 5622 -> 0
-WL248 -- 5621 -> 7
+WE248 -- 5621 -> 7
 WF234 -- 5620 -> 0
 e240 e243|e244|o239|o240 b248|b249|b250|b251|b252 o244 e238 b226 o222 e221|e222|o225|o226
 b230|b231|b232|b233|b234 e226 o220 b207 e204 e207|e208|o203|o204 b212|b213|b214|b215|b216 o208
 e202 b189 o186 e185|e186|o189|o190 b194|b195|b196|b197|b198 e190 o184 b171 e168 --g
-e171|e172|o167|o168 b176|b177|b178|b179|b180 o172 e166 w2 WW160 -- prepare 5604 -> 0
+e171|e172|o167|o168 b176|b177|b178|b179|b180 o172 e166 w2 WW160 -- 
 WE156 -- 5604 -> 0
 WE142 -- 5603 -> 0
 b135 b128 b134 o130 o118 e145 b129 e109 --h
 b110 o110 o95 o105 o101 e116 e114 e83 --i
 A62 -- ott starting salvo
 --G282 -- EEEE salvo construction otts
-GA282 -- prepare 5562 -> 0
+GA282 -- 
 WE204 -- 5562 -> 0
 WE190 -- prepare 5560 -> 0 (using 0 encoding)
 WE176 -- 5560 -> 0
-GB168 l e154|e155|e1156|o157|o158|o159 r o179|o180|o181|e182|e183|e184 GC174 w2 -- prepare 5552 -> 0
+GB168 l e154|e155|e1156|o157|o158|o159 r o179|o180|o181|e182|e183|e184 GC174 w2 -- 
 WE152 -- 5552 -> 0
 WF138 -- prepare 5550 -> 7 (using 0 encoding)
-WL154 -- 5550 -> 7
-l LM144 WW200 -- prepare 5544 -> 0
+WE154 -- 5550 -> 7
+l LM144 WW200 -- 
 WE728 -- 5544 -> 0
-WL714 -- 5543 -> 7
+WE714 -- 5543 -> 7
 F692 -- EEEE SoD close input lane
 WW866 -- get space for long wait
 v2676
@@ -626,14 +627,14 @@ LK53 -- should wait both for the SSWW SSSS EEEE reflection as well as for b42
 --EEEE o=8q, d=4q slow^2 reflectors to NNNE, and NEEE created
 --SSSS o=4q, d=4q splitter SSSW,EEEE to NEEE activated
 --SSSS            splitter SWWW,EEEE to NNNE activated
-w23 w27
+w23 w26
 l t22 b27 b19 b16 b34 b20 b26 -- boat ott SSSW through SSSS to SSSE
 b-24 -- input lane stop invocation better color
 R-24 -- input lane stop ott
---SSSS            (glider reaching SSWW to NNNN mwss seed) prepare 5016 -> 0
+--SSSS            (glider reaching SSWW to NNNN mwss seed)
 --#
 WR20 -- 5016 -> 0 WE/WF cannot be used -13%1024 collides with the mwss activating glider
-r e42 WW42 WW42 WV42 -- should wait the SSWW SSSS NNNN reflection (seed activation) prepare 5014 -> 0
+r e42 WW42 WW42 WV42 -- should wait the SSWW SSSS NNNN reflection (seed activation)
 WE52 -- 5014 -> 0
 U54 -- ott EEEE->SSSS->>SSWW then ott180 >> SSSS ott >> kernel
 B32 -- SoD near input lane last SSSS part

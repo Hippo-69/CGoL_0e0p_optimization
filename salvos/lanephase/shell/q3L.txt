@@ -41,33 +41,33 @@ e-4 o-8 o-6 e6 b-6 o7 b2 o11 -- *
 e10 e7 b7 b-4 b5 b-1 b-13 b-10 -- =
 o-15 e-11 b-7 b-15 b-6 -- o-15 OK
 e-10 o4 o-2 b10 b2 b11 b13 b5 b-4 b5 -- *
-e4 -- prepare 6165 -> 0
+e4 -- 
 WE20 -- 6165 -> 0
 e-1 o9 e7 b-2 b7 b-4 -- *
-o-7 o2 --prepare 6161 -> 7
-WL24 -- 6161 -> 7
+o-7 o2 --
+WE24 -- 6161 -> 7
 b11 b3 b12 -- *
 e13 o-1 o5 b-7 b-14 b-5 b-10 b-5 b-4 e-11 -- * b-11 crushes
 o-2 b6 b4 b9 b1 e10 -- *
-o9 o4 b-14|b-7|b-4|b-3 e-1 e6 b-3 b6 b-5 -- * -- prepare 6146 -> 0
+o9 o4 b-14|b-7|b-4|b-3 e-1 e6 b-3 b6 b-5 -- * -- 
 WE20 -- 6146 -> 0
-WM06 -- 6145 -> 7
-WM22 -- 6144 -> 7
-WL38 -- 6143 -> 7
+WF06 -- 6145 -> 7
+WF22 -- 6144 -> 7
+WE38 -- 6143 -> 7
 WE24 -- 6142 -> 0
 WF10 -- prepare 6140 -> 0 (using 0 encoding)
 WF26 -- 6140 -> 0
 WE42 -- prepare 6136 -> 7 (using 0 encoding)
-WL28 -- 6136 -> 7
+WE28 -- 6136 -> 7
 WF14 -- prepare 6134 -> 0 (using 0 encoding)
 WE30 -- 6134 -> 0
-WL16 -- 6133 -> 7
+WE16 -- 6133 -> 7
 WE2-- 6132 -> 0
 o-8 o1 b10 b2 b11 -- *
-o12 e-2 e4 b-8 b-15 b-6 -- prepare 6125 -> 0
+o12 e-2 e4 b-8 b-15 b-6 -- 
 WF-8 -- 6125 -> 0
 WF8 -- prepare 6123 -> 7 (using 0 encoding)
-WL24 -- 6123 -> 7
+WE24 -- 6123 -> 7
 WF10 -- 6122 -> 0
 WE26 -- prepare 6120 -> 0 (using 0 encoding)
 WE12 -- 6120 -> 0
@@ -76,23 +76,23 @@ WE14 -- 6116 -> 0
 WF0  -- prepare 6114 -> 0 (using 0 encoding)
 WF16 -- 6114 -> 0
 b2 b0 b-11|b-8|b-7 b-4 b-11 -- * b-15 is OK
-o-2 o-1 e4 o2 e-15 e-9 b-8 -- prepare 6106 -> 7
-WL52 -- 6106 -> 7
-WL38 -- 6105 -> 7
+o-2 o-1 e4 o2 e-15 e-9 b-8 -- 
+WE52 -- 6106 -> 7
+WE38 -- 6105 -> 7
 WE24 -- 6104 -> 0
 WF10 -- 6103 -> 0
-WL26 -- 6102 -> 7
+WE26 -- 6102 -> 7
 WE12 -- 6101 -> 0
 e1 -- o-15 crushes
 o-1 o2 b2 b-2 b7 b-4 -- *
 e-7 o11 o-1 b8 b9 b3 b12 -- *
 e13 o-1 o5 b-7 b-14 b-5 -- * glider 2 times reflected pushing block to SSSE interrupting EEEE oggca. It would be nice to allow delaying it.
 b-2 b-3 b5 b12 -- boat 5_16_-8 ott SSSW to NEEE
-b-8 b-6 b-12 -- prepare 6066 -> 0
+b-8 b-6 b-12 -- 
 WF08 -- 6066 -> 0
 WE24 -- prepare 6064 -> 0 (using 0 encoding)
 WE10 -- 6064 -> 0
-b-7 b-12|b-8|b-7 b9 b8 b7 b6 b5 b4 b13 b2 b7|b8|b9|b10|b11|b12 b12 b11 b13 b36 -- prepare 6056 -> 0
+b-7 b-12|b-8|b-7 b9 b8 b7 b6 b5 b4 b13 b2 b7|b8|b9|b10|b11|b12 b12 b11 b13 b36 -- 
 WE76 -- 6056 -> 0
 WE62 -- prepare 6054 -> 0 (using 0 encoding)
 WE48 -- 6054 -> 0
@@ -100,15 +100,15 @@ b38 o36 e40 b37 b42 b35 b40|b41|b42|b43|b44 b70 b70 -- *
 e73 o80 o97 o95 o111 b118 b107 b120 b121 -- *
 o133 o136 o143 o136 o157 b145|b146|b147|b148|b149|b150 b200 -- *
 e196 b211 b216|b219|b220 o213 b221 o219 b211 e232 b278 -- *
-e274 b289 -- prepare 6035 -> 0
+e274 b289 -- 
 WE348 -- 6035 -> 0
-b294|b297|b298 o291 b299 o297 b289 e310 b356 -- * prepare 6031 -> 0
+b294|b297|b298 o291 b299 o297 b289 e310 b356 -- * 
 WE412 -- 6031 -> 0
-e352 b367 b372|b375|b376 o369 b377 o375 b367 e388 -- prepare 6025 -> 0
+e352 b367 b372|b375|b376 o369 b377 o375 b367 e388 -- 
 WE416 -- 6025 -> 0
 b425 b418 -- *
 o426 o439 b451
-e443 -- fast pull start, prepare 6021 -> 0
+e443 -- fast pull start
 w6 -- a
 WE450 -- 6021 -> 0
 w27 LH448 --fast pull

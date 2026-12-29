@@ -5,14 +5,14 @@ LK53 -- should wait both for the SSWW SSSS EEEE reflection as well as for b42
 --EEEE o=8q, d=4q slow^2 reflectors to NNNE, and NEEE created
 --SSSS o=4q, d=4q splitter SSSW,EEEE to NEEE activated
 --SSSS            splitter SWWW,EEEE to NNNE activated
-w23 w27
+w23 w26
 l t22 b27 b19 b16 b34 b20 b26 -- boat ott SSSW through SSSS to SSSE
 b-24 -- input lane stop invocation better color
 R-24 -- input lane stop ott
---SSSS            (glider reaching SSWW to NNNN mwss seed) prepare 5016 -> 0
+--SSSS            (glider reaching SSWW to NNNN mwss seed)
 --#
 WR20 -- 5016 -> 0 WE/WF cannot be used -13%1024 collides with the mwss activating glider
-r e42 WW42 WW42 WV42 -- should wait the SSWW SSSS NNNN reflection (seed activation) prepare 5014 -> 0
+r e42 WW42 WW42 WV42 -- should wait the SSWW SSSS NNNN reflection (seed activation)
 WE52 -- 5014 -> 0
 U54 -- ott EEEE->SSSS->>SSWW then ott180 >> SSSS ott >> kernel
 B32 -- SoD near input lane last SSSS part
